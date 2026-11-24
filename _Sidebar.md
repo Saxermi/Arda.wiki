@@ -1,0 +1,6 @@
+- [Home](https://github.com/Saxermi/Arda/wiki)
+- [Quickstart](https://github.com/Saxermi/Arda/wiki/Quickstart)
+- [Language](https://github.com/Saxermi/Arda/wiki/Language)
+- [Modules](https://github.com/Saxermi/Arda/wiki/Modules)
+- [AMDE](https://github.com/Saxermi/Arda/wiki/AMDE)
+- [Source repository](https://github.com/Saxermi/Arda)
