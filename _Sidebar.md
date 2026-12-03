@@ -2,5 +2,6 @@
 - [Quickstart](https://github.com/Saxermi/Arda/wiki/Quickstart)
 - [Language](https://github.com/Saxermi/Arda/wiki/Language)
 - [Modules](https://github.com/Saxermi/Arda/wiki/Modules)
-- [AMDE](https://github.com/Saxermi/Arda/wiki/AMDE)
+- [MathDoc and AMDE](https://github.com/Saxermi/Arda/wiki/AMDE)
+- [Developing Arda](https://github.com/Saxermi/Arda/wiki/Developing-Arda)
 - [Source repository](https://github.com/Saxermi/Arda)
